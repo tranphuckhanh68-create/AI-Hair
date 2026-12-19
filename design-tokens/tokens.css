@@ -1,0 +1,332 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --ah-brand-100: #fff1ec;
+  --ah-brand-200: #ffdace;
+  --ah-brand-300: #ffb8a1;
+  --ah-brand-400: #ff9370;
+  --ah-brand-500: #ff7a50;
+  --ah-brand-600: #ff5d2c;
+  --ah-brand-700: #e04518;
+  --ah-brand-800: #b33712;
+  --ah-brand-900: #80280e;
+  --ah-brand-1000: #4d180a;
+  --ah-blush-100: #fff7f3;
+  --ah-blush-200: #ffeadf;
+  --ah-blush-300: #ffd9c7;
+  --ah-blush-400: #ffc2a8;
+  --ah-blush-500: #f9a988;
+  --ah-blush-600: #e88a66;
+  --ah-blush-700: #c06845;
+  --ah-blush-800: #8f4b30;
+  --ah-blush-900: #613322;
+  --ah-blush-1000: #3d1f14;
+  --ah-neutral-100: #ffffff;
+  --ah-neutral-200: #f6f8fa;
+  --ah-neutral-300: #edf0f4;
+  --ah-neutral-400: #e1e5eb;
+  --ah-neutral-500: #d0d5dd;
+  --ah-neutral-600: #a3aab8;
+  --ah-neutral-700: #7c8496;
+  --ah-neutral-800: #566074;
+  --ah-neutral-900: #343c4e;
+  --ah-neutral-1000: #1a1f2b;
+  --ah-success-100: #ecfdf3;
+  --ah-success-200: #d1fadf;
+  --ah-success-300: #a6f4c5;
+  --ah-success-400: #6ce9a6;
+  --ah-success-500: #32d583;
+  --ah-success-600: #12b76a;
+  --ah-success-700: #039855;
+  --ah-success-800: #027a48;
+  --ah-success-900: #05603a;
+  --ah-success-1000: #054f31;
+  --ah-warning-100: #fbf3e6;
+  --ah-warning-200: #f7e5c7;
+  --ah-warning-300: #f0d099;
+  --ah-warning-400: #e8b966;
+  --ah-warning-500: #e09f2e;
+  --ah-warning-600: #d98a00;
+  --ah-warning-700: #b07003;
+  --ah-warning-800: #865706;
+  --ah-warning-900: #614009;
+  --ah-warning-1000: #3e2a0b;
+  --ah-danger-100: #fbeae9;
+  --ah-danger-200: #f7d1ce;
+  --ah-danger-300: #f0aba6;
+  --ah-danger-400: #e88179;
+  --ah-danger-500: #f1493b;
+  --ah-danger-600: #f12717;
+  --ah-danger-700: #b0261d;
+  --ah-danger-800: #861f19;
+  --ah-danger-900: #611916;
+  --ah-danger-1000: #3e1313;
+  --ah-info-100: #eaf2fc;
+  --ah-info-200: #d1e2f8;
+  --ah-info-300: #abcbf3;
+  --ah-info-400: #82b1ec;
+  --ah-info-500: #5494e6;
+  --ah-info-600: #2e7de0;
+  --ah-info-700: #2766b6;
+  --ah-info-800: #204f8d;
+  --ah-info-900: #193a67;
+  --ah-info-1000: #132743;
+  --ah-violet-100: #f5f3ff;
+  --ah-violet-200: #ede9fe;
+  --ah-violet-300: #ddd6fe;
+  --ah-violet-400: #c4b5fd;
+  --ah-violet-500: #a78bfa;
+  --ah-violet-600: #8b5cf6;
+  --ah-violet-700: #7c3aed;
+  --ah-violet-800: #6d28d9;
+  --ah-violet-900: #5b21b6;
+  --ah-violet-1000: #4c1d95;
+
+  /* dimension */
+  --ah-root-0: 0px;
+  --ah-root-1: 1px;
+  --ah-root-2: 2px;
+  --ah-root-3: 3px;
+  --ah-root-4: 4px;
+  --ah-root-6: 6px;
+  --ah-root-8: 8px;
+  --ah-root-10: 10px;
+  --ah-root-12: 12px;
+  --ah-root-14: 14px;
+  --ah-root-16: 16px;
+  --ah-root-18: 18px;
+  --ah-root-20: 20px;
+  --ah-root-24: 24px;
+  --ah-root-26: 26px;
+  --ah-root-28: 28px;
+  --ah-root-32: 32px;
+  --ah-root-36: 36px;
+  --ah-root-40: 40px;
+  --ah-root-44: 44px;
+  --ah-root-48: 48px;
+  --ah-root-56: 56px;
+  --ah-root-62: 62px;
+  --ah-root-64: 64px;
+  --ah-root-66: 66px;
+  --ah-root-72: 72px;
+  --ah-root-80: 80px;
+  --ah-root-88: 88px;
+  --ah-root-96: 96px;
+  --ah-corner-radius-4: var(--ah-root-4);
+  --ah-corner-radius-6: var(--ah-root-6);
+  --ah-corner-radius-8: var(--ah-root-8);
+  --ah-corner-radius-12: var(--ah-root-12);
+  --ah-corner-radius-16: var(--ah-root-16);
+  --ah-corner-radius-20: var(--ah-root-20);
+  --ah-corner-radius-24: var(--ah-root-24);
+  --ah-corner-radius-full: var(--ah-root-96);
+  --ah-border-1: var(--ah-root-1);
+  --ah-border-2: var(--ah-root-2);
+  --ah-gap-margin-4: var(--ah-root-4);
+  --ah-gap-margin-8: var(--ah-root-8);
+  --ah-gap-margin-12: var(--ah-root-12);
+  --ah-gap-margin-16: var(--ah-root-16);
+  --ah-gap-margin-20: var(--ah-root-20);
+  --ah-gap-margin-24: var(--ah-root-24);
+  --ah-gap-margin-32: var(--ah-root-32);
+  --ah-gap-margin-40: var(--ah-root-40);
+  --ah-gap-margin-48: var(--ah-root-48);
+  --ah-gap-margin-64: var(--ah-root-64);
+  --ah-opacity-3: 0.03;
+  --ah-opacity-8: 0.08;
+  --ah-opacity-16: 0.16;
+  --ah-opacity-24: 0.24;
+  --ah-opacity-32: 0.32;
+  --ah-opacity-40: 0.4;
+  --ah-opacity-48: 0.48;
+  --ah-opacity-56: 0.56;
+  --ah-opacity-64: 0.64;
+  --ah-opacity-72: 0.72;
+  --ah-layout-android-width: 360px;
+  --ah-layout-android-height: 800px;
+  --ah-layout-android-columns: 4;
+  --ah-layout-android-margin: var(--ah-root-16);
+  --ah-layout-android-gutter: var(--ah-root-12);
+  --ah-layout-android-status-bar: var(--ah-root-24);
+  --ah-layout-android-app-bar: var(--ah-root-48);
+  --ah-layout-android-bottom-navigation: var(--ah-root-64);
+  --ah-layout-android-system-navigation: var(--ah-root-48);
+  --ah-layout-android-touch-target: var(--ah-root-48);
+  --ah-layout-android-icon: var(--ah-root-24);
+  --ah-layout-ios-width: 390px;
+  --ah-layout-ios-height: 844px;
+  --ah-layout-ios-columns: 4;
+  --ah-layout-ios-margin: var(--ah-root-16);
+  --ah-layout-ios-gutter: var(--ah-root-12);
+  --ah-layout-ios-status-bar: 54px;
+  --ah-layout-ios-app-bar: var(--ah-root-44);
+  --ah-layout-ios-bottom-navigation: var(--ah-root-62);
+  --ah-layout-ios-system-navigation: 21px;
+  --ah-layout-ipados-width: 834px;
+  --ah-layout-ipados-height: 1194px;
+  --ah-layout-ipados-columns: 8;
+  --ah-layout-ipados-margin: var(--ah-root-20);
+  --ah-layout-ipados-gutter: var(--ah-root-16);
+  --ah-layout-ipados-status-bar: var(--ah-root-24);
+  --ah-layout-ipados-app-bar: var(--ah-root-44);
+  --ah-layout-ipados-bottom-navigation: var(--ah-root-62);
+  --ah-layout-ipados-system-navigation: 21px;
+  --ah-grid-container-8: var(--ah-root-8);
+  --ah-grid-container-12: var(--ah-root-12);
+  --ah-grid-container-16: var(--ah-root-16);
+  --ah-grid-container-20: var(--ah-root-20);
+  --ah-grid-container-24: var(--ah-root-24);
+
+  /* typography */
+  --ah-font-hanken-grotesk-font-family: "Hanken Grotesk";
+  --ah-font-hanken-grotesk-fw-regular: 400;
+  --ah-font-hanken-grotesk-fw-medium: 500;
+  --ah-font-hanken-grotesk-fw-bold: 700;
+  --ah-font-hanken-grotesk-fw-black: 900;
+  --ah-font-size-10: var(--ah-root-10);
+  --ah-font-size-12: var(--ah-root-12);
+  --ah-font-size-14: var(--ah-root-14);
+  --ah-font-size-16: var(--ah-root-16);
+  --ah-font-size-18: var(--ah-root-18);
+  --ah-font-size-24: var(--ah-root-24);
+  --ah-font-size-32: var(--ah-root-32);
+  --ah-font-size-48: var(--ah-root-48);
+  --ah-font-size-56: var(--ah-root-56);
+  --ah-font-size-64: var(--ah-root-64);
+  --ah-font-size-20: var(--ah-root-20);
+  --ah-font-size-80: var(--ah-root-80);
+  --ah-font-size-96: var(--ah-root-96);
+  --ah-line-height-8: var(--ah-root-14);
+  --ah-line-height-12: var(--ah-root-18);
+  --ah-line-height-14: var(--ah-root-20);
+  --ah-line-height-16: var(--ah-root-24);
+  --ah-line-height-18: var(--ah-root-26);
+  --ah-line-height-24: var(--ah-root-32);
+  --ah-line-height-32: var(--ah-root-40);
+  --ah-line-height-48: var(--ah-root-56);
+  --ah-line-height-56: var(--ah-root-64);
+  --ah-line-height-64: var(--ah-root-72);
+  --ah-line-height-10: var(--ah-root-16);
+  --ah-line-height-20: var(--ah-root-28);
+  --ah-line-height-28: var(--ah-root-36);
+  --ah-line-height-36: var(--ah-root-44);
+  --ah-line-height-40: var(--ah-root-48);
+  --ah-line-height-72: var(--ah-root-80);
+  --ah-line-height-80: var(--ah-root-88);
+  --ah-line-height-88: var(--ah-root-96);
+
+  /* semantic */
+  --ah-surface-neutral-primary: var(--ah-neutral-100);
+  --ah-surface-neutral-secondary: var(--ah-neutral-200);
+  --ah-surface-neutral-tertiary: var(--ah-neutral-300);
+  --ah-surface-neutral-overlay-primary: #f6f8fa99;
+  --ah-surface-neutral-overlay-second: #e1e5eb40;
+  --ah-surface-neutral-inverse: var(--ah-neutral-1000);
+  --ah-surface-brand-primary: var(--ah-brand-600);
+  --ah-surface-brand-hover: var(--ah-brand-500);
+  --ah-surface-brand-pressed: var(--ah-brand-700);
+  --ah-surface-brand-subtle: var(--ah-brand-100);
+  --ah-surface-brand-blush: var(--ah-blush-200);
+  --ah-surface-brand-blush-subtle: var(--ah-blush-100);
+  --ah-surface-brand-active: var(--ah-violet-600);
+  --ah-surface-state-success-subtle: #d1fadf4d;
+  --ah-surface-state-warning-subtle: var(--ah-warning-100);
+  --ah-surface-state-danger-subtle: #f7d1ce4d;
+  --ah-surface-state-info-subtle: var(--ah-info-100);
+  --ah-text-icon-primary-primary: var(--ah-neutral-1000);
+  --ah-text-icon-primary-secondary: var(--ah-neutral-800);
+  --ah-text-icon-primary-tertiary: var(--ah-neutral-700);
+  --ah-text-icon-primary-disabled: var(--ah-neutral-600);
+  --ah-text-icon-primary-inverse: var(--ah-neutral-100);
+  --ah-text-icon-primary-brand: var(--ah-brand-600);
+  --ah-text-icon-primary-link: var(--ah-violet-500);
+  --ah-text-icon-state-success: var(--ah-success-600);
+  --ah-text-icon-state-warning: var(--ah-warning-500);
+  --ah-text-icon-state-danger: var(--ah-danger-600);
+  --ah-text-icon-state-info: var(--ah-info-600);
+  --ah-stroke-brand-primary: var(--ah-neutral-100);
+  --ah-stroke-brand-second: var(--ah-neutral-300);
+  --ah-stroke-brand-strong: var(--ah-neutral-400);
+  --ah-stroke-brand-brand: var(--ah-brand-600);
+  --ah-stroke-brand-focus: var(--ah-brand-400);
+  --ah-stroke-state-success: var(--ah-success-600);
+  --ah-stroke-state-warning: var(--ah-warning-600);
+  --ah-stroke-state-danger: var(--ah-danger-600);
+  --ah-stroke-state-info: var(--ah-info-600);
+}
+
+/* Dark mode: đặt data-theme="dark" trên <html> */
+[data-theme="dark"] {
+  --ah-surface-neutral-primary: var(--ah-neutral-1000);
+  --ah-surface-neutral-secondary: var(--ah-neutral-1000);
+  --ah-surface-neutral-tertiary: var(--ah-neutral-800);
+  --ah-surface-neutral-overlay-primary: #56607440;
+  --ah-surface-neutral-overlay-second: #7c849640;
+  --ah-surface-neutral-inverse: var(--ah-neutral-100);
+  --ah-surface-brand-primary: var(--ah-brand-600);
+  --ah-surface-brand-hover: var(--ah-brand-500);
+  --ah-surface-brand-pressed: var(--ah-brand-700);
+  --ah-surface-brand-subtle: var(--ah-brand-900);
+  --ah-surface-brand-blush: var(--ah-blush-900);
+  --ah-surface-brand-blush-subtle: var(--ah-blush-1000);
+  --ah-surface-brand-active: var(--ah-brand-700);
+  --ah-surface-state-success-subtle: var(--ah-success-900);
+  --ah-surface-state-warning-subtle: var(--ah-warning-900);
+  --ah-surface-state-danger-subtle: #861f194d;
+  --ah-surface-state-info-subtle: var(--ah-info-900);
+  --ah-text-icon-primary-primary: var(--ah-neutral-100);
+  --ah-text-icon-primary-secondary: var(--ah-neutral-500);
+  --ah-text-icon-primary-tertiary: var(--ah-neutral-600);
+  --ah-text-icon-primary-disabled: var(--ah-neutral-700);
+  --ah-text-icon-primary-inverse: var(--ah-neutral-1000);
+  --ah-text-icon-primary-brand: var(--ah-brand-500);
+  --ah-text-icon-primary-link: var(--ah-violet-300);
+  --ah-text-icon-state-success: var(--ah-success-400);
+  --ah-text-icon-state-warning: var(--ah-warning-400);
+  --ah-text-icon-state-danger: var(--ah-danger-400);
+  --ah-text-icon-state-info: var(--ah-info-400);
+  --ah-stroke-brand-primary: #5660744d;
+  --ah-stroke-brand-second: var(--ah-neutral-800);
+  --ah-stroke-brand-strong: var(--ah-neutral-700);
+  --ah-stroke-brand-brand: var(--ah-brand-600);
+  --ah-stroke-brand-focus: var(--ah-brand-400);
+  --ah-stroke-state-success: var(--ah-success-400);
+  --ah-stroke-state-warning: var(--ah-warning-400);
+  --ah-stroke-state-danger: var(--ah-danger-400);
+  --ah-stroke-state-info: var(--ah-info-400);
+}
+
+/* text-style, effect */
+.ah-heading-h1-bold { font: 700 64px/72px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-heading-h2-bold { font: 700 56px/64px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-heading-h3-bold { font: 700 48px/56px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-heading-h4-bold { font: 700 32px/40px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-heading-h5-bold { font: 700 18px/26px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-24-regular { font: 400 24px/32px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-24-medium { font: 500 24px/32px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-24-bold { font: 700 24px/32px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-18-regular { font: 400 18px/26px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-18-medium { font: 500 18px/26px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-18-bold { font: 700 18px/26px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-14-regular { font: 400 14px/20px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-14-medium { font: 500 14px/20px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-14-bold { font: 700 14px/20px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-12-regular { font: 400 12px/18px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-12-medium { font: 500 12px/18px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-12-bold { font: 700 12px/18px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-10-regular { font: 400 10px/16px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-10-medium { font: 500 10px/16px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-10-bold { font: 700 10px/16px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-16-regular { font: 400 16px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-16-medium { font: 500 16px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-body-16-bold { font: 700 16px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-token-button-16px-bold { font: 700 16px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-token-button-14px-bold { font: 700 14px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-token-button-12px-bold { font: 700 12px/24px "Hanken Grotesk"; letter-spacing: 0px; }
+.ah-effect-shadow-elevation-2 { box-shadow: 0px 0px 12px 0px #3838381a; }
+.ah-effect-intershadonw-card-press { box-shadow: inset 5px 5px 40.8px 0px #e5b09540; }
+.ah-effect-backgroundblur-lg { backdrop-filter: blur(30px); }
+.ah-effect-intershadonw-card-default { box-shadow: 0px 4px 4px 0px #ffb5b540, inset 0px 4px 11.6px 0px #ffffffab; }
+.ah-effect-shadow-elevation-1 { box-shadow: 0px 0px 11.3px 0px #b5837421; }
+.ah-effect-dropdw-hover-focus-md-blue { box-shadow: 0px 0px 0px 3px #e6f7ff; }
+.ah-effect-shadow-elevation-3 { box-shadow: 11px 0px 8px 0px #9775e814, -4px 0px 11.3px 0px #f6ba8f21; }
